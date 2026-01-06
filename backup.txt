@@ -1,0 +1,7 @@
+#1;beutiful;1;text.txt;1;#
+#7;hii;2;text.txt;1;txt.txt;1;#
+#7;hello;2;text.txt;1;txt.txt;2;#
+#11;lamjane;2;text.txt;1;txt.txt;2;#
+#14;omkar;1;txt.txt;1;#
+#26;#omkar;1;text.txt;2;#
+#26;1234;1;text.txt;1;#
